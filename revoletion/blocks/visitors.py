@@ -200,7 +200,7 @@ class VisualizationBlockVisitor(BlockVisitor[None]):
         )
 
         for mode in ["ac", "dc"]:
-            pwr = getattr(self, f"pwr_ext_{mode}_max", 0)
+            pwr = getattr(block, f"pwr_ext_{mode}_max", 0)
             if pwr == 0:
                 continue
 
